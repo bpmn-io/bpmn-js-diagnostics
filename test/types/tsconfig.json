@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "allowJs": false,
+    "checkJs": false,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "skipLibCheck": false,
+    "noImplicitAny": true
+  },
+  "include": [
+    "./*.spec.ts",
+    "../../lib/**/*.d.ts"
+  ]
+}
