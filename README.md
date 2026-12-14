@@ -1,5 +1,7 @@
 # bpmn-js-diagnostics
 
+[![CI](https://github.com/bpmn-io/bpmn-js-diagnostics/workflows/CI/badge.svg)](https://github.com/bpmn-io/bpmn-js-diagnostics/actions?query=workflow%3ACI)
+
 Collect reports about diagram elements from several sources, e.g. [bpmnlint](https://github.com/bpmn-io/bpmnlint) or other providers, in one place within [bpmn-js](https://github.com/bpmn-io/bpmn-js).
 
 Show the issues as markers on the canvas and next to the affected fields in the [properties panel](https://github.com/bpmn-io/bpmn-js-properties-panel). Allow users to navigate to them.
