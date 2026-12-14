@@ -1,0 +1,68 @@
+/**
+ * Semantic tokens, copied from `@bpmn-io/theme` to style the markers
+ * according to this theme.
+ *
+ * Names and values of the tokens should stay intact with the `@bpmn-io/theme`
+ * source of truth, to ensure matching styles and allow overrides with an
+ * alternative theme.
+ */
+.bio-theme-parent {
+  --bio-text-on-primary: hsl(0, 0%, 100%);
+  --bio-surface-inverted: hsl(0, 0%, 22%);
+  --bio-danger: hsl(360, 100%, 45%);
+  --bio-info: hsl(205, 100%, 40%);
+  --bio-danger-marker: var(--bio-danger);
+  --bio-warning-marker: hsl(28, 100%, 45%);
+  --bio-info-marker: var(--bio-info);
+}
+
+.bjs-diagnostics-marker,
+.bjs-diagnostics-marker * {
+  box-sizing: border-box;
+}
+
+.bjs-diagnostics-marker {
+  --marker-color: var(--bio-text-on-primary);
+  --marker-bg-color: var(--bio-surface-inverted);
+  --marker-size: var(--bjs-diagnostics-marker-size, 18px);
+
+  background: var(--marker-bg-color);
+  color: var(--marker-color);
+  border-radius: 100%;
+  height: var(--marker-size);
+  width: var(--marker-size);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bjs-diagnostics-marker-button {
+  display: flex;
+  padding: 0;
+  border: none;
+  background: none;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+.bjs-diagnostics-marker-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.bjs-diagnostics-marker svg {
+  width: var(--marker-size);
+  height: var(--marker-size);
+}
+
+.bjs-diagnostics-marker-error {
+  --marker-bg-color: var(--bio-danger-marker);
+}
+
+.bjs-diagnostics-marker-warning {
+  --marker-bg-color: var(--bio-warning-marker);
+}
+
+.bjs-diagnostics-marker-info {
+  --marker-bg-color: var(--bio-info-marker);
+}
